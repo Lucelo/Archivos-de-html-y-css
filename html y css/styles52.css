@@ -1,0 +1,9 @@
+.filas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.item {
+    margin: 10px;
+}

@@ -1,0 +1,25 @@
+/* Estilos para Ejercicio 28 - Menú de cursores */
+.menu-cursor ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    justify-content: center;
+}
+
+.menu-cursor li {
+    margin: 10px;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.default { cursor: default; }
+.pointer { cursor: pointer; }
+.crosshair { cursor: crosshair; }
+.move { cursor: move; }
+.text { cursor: text; }
+.wait { cursor: wait; }
+.help { cursor: help; }
+.not-allowed { cursor: not-allowed; }

@@ -1,0 +1,15 @@
+.container {
+    column-count: 4;
+}
+
+@media (max-width: 800px) {
+    .container {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 1280px) {
+    .container {
+        column-count: 3;
+    }
+}

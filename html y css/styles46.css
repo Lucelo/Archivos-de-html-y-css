@@ -1,0 +1,7 @@
+.lista ol li:only-child {
+    color: green;
+}
+
+.tabla tr:only-of-type {
+    background-color: yellow;
+}

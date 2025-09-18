@@ -1,0 +1,7 @@
+table td::first-letter {
+    color: red;
+}
+
+table td::first-line {
+    font-weight: bold;
+}

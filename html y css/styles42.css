@@ -1,0 +1,19 @@
+/* Estilos para Ejercicio 42 */
+input[type="text"] {
+    background-color: lightblue;
+}
+
+input[type="checkbox"] {
+    background-color: lightgreen;
+}
+
+input[type="radio"] {
+    background-color: lightcoral;
+}
+
+input[type="submit"] {
+    background-color: lightgray;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}

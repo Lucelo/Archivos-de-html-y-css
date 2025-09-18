@@ -1,0 +1,10 @@
+/* Estilos para Ejercicio 43 */
+.contenedor p:first-child {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.contenedor p:last-child {
+    background-color: lightblue;
+    font-style: italic;
+}

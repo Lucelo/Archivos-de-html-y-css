@@ -1,0 +1,15 @@
+/* Estilos para Ejercicio 40 */
+.padre > .hijo {
+    background-color: lightblue;
+    padding: 10px;
+}
+
+.padre p {
+    color: blue;
+    font-weight: bold;
+}
+
+.hijo > p {
+    color: red;
+    font-style: italic;
+}

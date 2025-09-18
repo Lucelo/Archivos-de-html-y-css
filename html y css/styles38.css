@@ -1,0 +1,37 @@
+/* Estilos para Ejercicio 38 */
+.contenedor {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header, footer {
+    background-color: #444;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.columna {
+    padding: 10px;
+    float: left;
+}
+
+.menu {
+    background-color: #f8b400;
+    width: 20%;
+}
+
+.contenido {
+    background-color: #007bff;
+    width: 60%;
+}
+
+.lateral {
+    background-color: #ff6600;
+    width: 20%;
+}
+
+footer {
+    clear: both;
+}

@@ -1,0 +1,10 @@
+/* Estilos para Ejercicio 41 */
+.contenedor p + p {
+    color: red;
+    font-weight: bold;
+}
+
+.contenedor p ~ p {
+    background-color: lightgray;
+    padding: 5px;
+}

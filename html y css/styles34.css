@@ -1,0 +1,30 @@
+/* Estilos para Ejercicio 34 - Tres columnas con posicionamiento y márgenes */
+.contenedor {
+    display: flex;
+    width: 80%;
+    margin: auto;
+}
+
+.columna {
+    padding: 20px;
+    border: 1px solid #000;
+}
+
+.menu {
+    background-color: #f8b400;
+    width: 20%;
+    position: absolute;
+    left: 10px;
+}
+
+.contenido {
+    background-color: #007bff;
+    width: 60%;
+    margin-left: 22%;
+}
+
+.lateral {
+    background-color: #ff6600;
+    width: 20%;
+    margin-left: 2%;
+}

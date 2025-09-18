@@ -1,0 +1,16 @@
+/* Estilos para Ejercicio 31 - Iconos */
+.iconos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 2em;
+}
+
+.iconos i {
+    color: #007bff;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.iconos i:hover {
+    color: #ff6600;
+}

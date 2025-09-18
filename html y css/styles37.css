@@ -1,0 +1,11 @@
+/* Estilos para Ejercicio 37 */
+.elemento1, .elemento2, .elemento3, .elemento4 {
+    width: 100px;
+    height: 50px;
+    margin: 5px;
+    text-align: center;
+    line-height: 50px;
+    background-color: lightblue;
+    border: 1px solid black;
+    float: right;
+}

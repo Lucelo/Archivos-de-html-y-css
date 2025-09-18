@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: blue;
+}
+
+.etiqueta {
+    color: green;
+}
+
+table td {
+    border: 1px solid black;
+    padding: 5px;
+}

@@ -1,0 +1,7 @@
+h1::before {
+    content: '***';
+}
+
+h2::after {
+    content: '+++';
+}

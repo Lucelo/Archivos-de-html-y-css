@@ -1,0 +1,39 @@
+.inverso {
+    background-color: lightgreen;
+    color: navy;
+}
+
+.reverso {
+    background-color: lightblue;
+    color: brown;
+}
+
+#estilo1dam {
+	font-family:Times New Roman;
+	font-size:30px;
+	text-align:center;
+	color:#0000ff;
+	background-color:#bbbbbb;
+}
+
+.Subrayado{
+	background-color:red;
+}
+
+.Italica{
+	font-style:italic;
+}
+
+.pregunta{
+background-color:#ffff00;
+  border-width:1px;
+  border-style:solid;
+  border-color:#000000;
+}
+
+.respuesta{
+  border-width:1px;
+  border-style:dashed;
+  border-color:#000000;
+}
+

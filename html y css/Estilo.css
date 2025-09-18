@@ -1,0 +1,32 @@
+.resaltado {
+    color: red;
+    font-weight: bold;
+}
+
+.Parrafo1 {
+    background-color: orange;
+    color: green;
+}
+.centrado {
+    text-align: center;
+    color: blue;
+}
+.Alterado {
+    background-color: pink;
+    color: brown;
+    font-size: small;
+    text-decoration: underline;
+}
+
+.gray {
+    color: gray;
+}
+.izquierda {
+    text-align: left;
+    color: blue;
+}
+
+#especial {
+    color: red;
+    font-weight: bold;
+}
